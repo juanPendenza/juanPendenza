@@ -1,2 +1,2 @@
 # Portfolio #
-https://juanpendenza.github.io/portfolio/
+https://portfolio-juan-dev.vercel.app/
